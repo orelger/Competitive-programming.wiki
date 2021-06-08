@@ -1,6 +1,6 @@
 ## Background
 
-Here you can find the 14 exercises that I've solved:
+The list of exercises:
 
 1. Magic square 
 2. Car spark 
